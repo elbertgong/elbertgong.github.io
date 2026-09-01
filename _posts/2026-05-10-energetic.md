@@ -60,13 +60,13 @@ A psychedelic trip, maybe. Or the birth of a child. A close brush with death. Lo
 Some day, you'll be laying on the grass on a quiet day, and you'll look up at the open sky. You'll sigh deeply, and the muscles in your shoulders will loosen. You'll think about how little control you have over it all. You'll feel the quiet desperation fade out of your body, leaving behind a quiet clarity.
 
 I hope to use this board game as a gateway to invite people into this feeling.  
-On August 20, I'll be hosting a game night. The venue will be [anew.world](https://www.anew.world/), a lovely event space in the West Village in Manhattan.
+On September 22, I'll be hosting a game night. The venue will be [anew.world](https://www.anew.world/), a lovely event space in the West Village in Manhattan.
 
 <img src="/assets/images/energetic/event_room.jpg" class="img-wide" width="75%" />
 
  I would love nothing more than to have over a group of friends and strangers, introduce them to each other, and enjoy a casual board game over some afternoon tea and snacks. Consider yourself invited!
 
-[RSVP here.](https://luma.com/anew-energetic?tk=xfsQRn)
+[RSVP here.](https://luma.com/energetic-anewclimateweek)
 
 ---
 
